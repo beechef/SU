@@ -1,0 +1,71 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Turquoise Lagoon
+  m_Shader: {fileID: 4800000, guid: 3af9baab6eb6eaf469628cad9a619a38, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _WaveSprite1:
+        m_Texture: {fileID: 2800000, guid: b7f5ecd02c7a4555b5f22e26953798bc, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _WaveSprite2:
+        m_Texture: {fileID: 2800000, guid: bbd6d46db2fa489fa97d15c0db5ccf85, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _WaveSprite3:
+        m_Texture: {fileID: 2800000, guid: 9f44977cac4b4cac83e436e1482878e0, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _Contrast: 0.45
+    - _Density: 0.1
+    - _Distortion: 0.0017
+    - _Drift: 0.504
+    - _FoamWidth: 0.075
+    - _MaxSize: 0.2
+    - _MinSize: 0.1
+    - _ReflectionStrength: 0.401
+    - _ShapeSize: 30
+    - _Stroke: 1
+    - _TideHeight: 0.208
+    - _TidePeriod: 5
+    - _Triangles: 0
+    - _Twinkle: 1.09
+    - _WaveDirection: 80
+    - _WaveIntensity: 1
+    - _WaveSizeMax: 10
+    - _WaveSizeMin: 5
+    - _WaveSpeed: 2
+    m_Colors:
+    - _Aqua: {r: 0.96492994, g: 0.6, b: 1, a: 1}
+    - _Cyan: {r: 0.65408176, g: 0.427451, b: 1, a: 1}
+    - _Deep: {r: 0.40198326, g: 0.323, b: 1, a: 1}
+    - _FoamColor: {r: 0.94047904, g: 0.6273585, b: 1, a: 1}
+    - _HorizonWash: {r: 0.8399999, g: 0.75, b: 0.91, a: 0}
+    - _Overlap: {r: 0.943886, g: 0.627451, b: 1, a: 1}
+    - _ReflectionTint: {r: 0.6679393, g: 0.5518868, b: 1, a: 1}
+    - _Sea: {r: 0.80362, g: 0.46099997, b: 1, a: 1}
+    - _SparkleColor: {r: 1, g: 1, b: 1, a: 1}
+    - _StrokeColor: {r: 1, g: 0.6084906, b: 0.95649904, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1

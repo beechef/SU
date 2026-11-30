@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: 3af9baab6eb6eaf469628cad9a619a38
+ShaderImporter:
+  externalObjects: {}
+  defaultTextures:
+  - _WaveSprite1: {fileID: 2800000, guid: b7f5ecd02c7a4555b5f22e26953798bc, type: 3}
+  - _WaveSprite2: {fileID: 2800000, guid: bbd6d46db2fa489fa97d15c0db5ccf85, type: 3}
+  - _WaveSprite3: {fileID: 2800000, guid: 9f44977cac4b4cac83e436e1482878e0, type: 3}
+  nonModifiableTextures: []
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+

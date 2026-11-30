@@ -1,0 +1,17 @@
+BẦU TRỜI VEN BIỂN • SU / Cozy Coast Sky
+
+Xem thử
+Mở Assets/CozySky/Coastal Sky.unity rồi chọn Game. Camera ở độ cao 1,7 m và ngẩng 7° về +Z. Scene chứa camera và một Global Volume. Trong Scene View bật Skybox trong menu Effects, bật Post Processing để xem bloom, và bật Animated Materials hoặc vào Play để xem nhịp sáng.
+
+Gán vào cảnh ven biển
+1. Mở Window > Rendering > Lighting > Environment. Kéo M_CozyCoast_Sky.mat vào Skybox Material.
+2. Camera > Environment > Background Type chọn Skybox. Nếu camera có component Skybox riêng, chọn cùng material ở component đó.
+3. Chọn material để chỉnh trực tiếp. Mid Color Height dùng độ cao chuẩn hóa của hướng nhìn (0 ở đường chân trời, 1 ở thiên đỉnh). Tăng Horizon Transition Width để mint lan cao hơn. Lower Sky Color điều khiển phần vòm phía dưới. Camera phản chiếu cần vẽ skybox nếu muốn thu cả bầu trời vào texture gương. Camera gương của Cozy Ocean hiện chỉ thu vật thể.
+4. Band Angle xoay vệt so với hướng nhìn mẫu +Z. Band Width điều khiển bề rộng. Đặt Shimmer Amount = 0 để cố định độ sáng, hoặc bỏ Enable Sun Bands để xem gradient và sao.
+5. Star Size Min / Max là chiều dài từ đỉnh đến đáy theo độ góc. Star Thickness chỉnh bề ngang. Twinkle Amount = 0 để cố định độ sáng của từng sao.
+
+Bloom trong URP
+• Project hiện tại dùng PC_RPAsset (HDR bật). Nếu đổi Quality Level, kiểm tra mục Quality > HDR của URP Asset đang dùng và bật HDR trên camera hoặc chọn Use Pipeline Settings nếu có.
+• Bật Post Processing trên camera. Tạo Global Volume (Weight = 1), chọn profile Coastal Bloom.asset. Camera > Environment > Volume Mask phải bao gồm layer của Volume.
+• Trong Volume Profile > Bloom, Intensity quyết định độ mạnh quầng sáng trên toàn ảnh. Threshold chọn ngưỡng độ sáng bắt đầu đóng góp vào bloom. Preset dùng Intensity 0,16, Threshold 1,08 và Scatter 0,42. Có thể tắt override Bloom để so sánh lõi sao và dải nắng.
+• Sky Intensity và Saturation chỉ chỉnh nền gradient. Star Emission và Band Emission chỉnh hai nguồn sáng riêng trong skybox; Bloom cũng tác động lên những vật thể HDR đủ sáng khác trong camera.

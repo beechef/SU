@@ -1,0 +1,23 @@
+MẶT BIỂN COZY OCEAN
+
+Xem cảnh mẫu
+Mở Assets/CozyOcean/OceanStudy.unity, chọn Game và nhấn Play để xem chuyển động. Camera thấp hướng về nhà màu hồng và hai tảng đá cắt qua mặt nước. Material Turquoise Lagoon dùng đơn vị mét với giả định 1 Unity unit = 1 m.
+
+Gắn vào cảnh của bạn
+1. Tạo 3D Object > Plane nằm ngang trên XZ. Đặt pivot của plane ở đúng cao độ mặt nước.
+2. Kéo Turquoise Lagoon.mat lên Mesh Renderer rồi đặt GameObject vào layer Water.
+3. Thêm Ocean Planar Reflection vào plane. Component tự tạo camera gương trong Edit Mode và Play Mode. Trong Reflected Layers, chọn các layer của nhà, cây, đá và bờ. Camera gương tự loại Water. Resolution Scale mặc định là 0,65 theo mỗi chiều.
+4. Trên camera chính, đặt Depth Texture thành On hoặc Use Pipeline Settings khi URP Asset đã bật Depth Texture. Quality PC của SU đã bật sẵn. Khi dùng Quality Mobile, bật Depth Texture trên camera hoặc Mobile_RPAsset. Đá và bờ cần có phần chìm xuống nước và dùng material opaque có ghi depth để có viền.
+
+Ba nhóm chỉnh thường dùng
+• Waves → Wave Intensity chỉnh gợn và độ lệch của bóng. Đặt 0 để nước lặng. Polygon Drift và Twinkle Speed vẫn điều khiển hai chuyển động độc lập. Wave Stroke Opacity chỉnh riêng độ đậm nét trắng.
+• Sparkles → Sparkle Size Min/Max chỉnh khoảng kích thước hình, Sparkle Color chỉnh màu. Triangle Fraction = 1 cho toàn tam giác, = 0 cho toàn hình thoi.
+• Water Palette → năm ô màu quyết định bảng màu. Polygon Shapes → Polygon Size chỉnh kích thước mảng theo mét, Polygon Contrast chỉnh chênh sắc độ.
+
+Contact Foam → Contact Width đo theo độ sâu thẳng đứng. Cùng giá trị này, bờ thoải có dải bọt rộng hơn chân đá dốc. Reflections → Reflection Strength, Tint và Distortion chỉnh độc lập độ rõ, màu và độ lệch của bóng.
+
+Nhịp nước và hướng sóng
+• Contact Foam → Water Level Amplitude là biên độ dâng hoặc rút tối đa, nhân với Wave Intensity. Ví dụ 0,18 m × 0,55 ≈ 0,10 m mỗi phía. Rise and Fall Period là số giây cho một chu kỳ. Đặt Amplitude = 0 để khóa mực nước mà vẫn giữ các vệt sóng chạy.
+• Mực nước hiển thị của toàn plane, viền chân đá và mặt gương cùng lên xuống. Bờ càng thoải, đường nước càng tiến xa khi dâng. Collider của plane dùng cho vật lý vẫn ở cao độ gốc.
+• Waves → Travel Direction là hướng di chuyển trong tọa độ thế giới: 0° = +X, 90° = +Z, 180° = −X, 270° = −Z. Đỉnh sóng nằm ngang hướng di chuyển. Wave Speed chỉnh tốc độ của ba mẫu lấy từ waves.png. Wave Size Min / Max là khoảng chiều rộng theo mét. Mỗi vệt chọn một kích thước ổn định trong khoảng này, giữ tỷ lệ của sprite. Đặt hai giá trị bằng nhau để dùng cùng một chiều rộng.
+
