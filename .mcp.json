@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "unity-mcp": {
+      "type": "stdio",
+      "command": "C:\\Users\\Dat\\.unity/relay\\relay_win.exe",
+      "args": ["--mcp", "--project-path", "D:/Projects/SU"],
+      "env": {}
+    }
+  }
+}
